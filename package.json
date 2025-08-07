@@ -1,0 +1,17 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "build-custompages": "cd nova-components/Custompages && npm run dev",
+        "build-custompages-prod": "cd nova-components/Custompages && npm run prod",
+        "build-custom": "cd nova-components/Custom && npm run dev",
+        "build-custom-prod": "cd nova-components/Custom && npm run prod"
+    },
+    "devDependencies": {
+        "axios": "^1.6.1",
+        "laravel-vite-plugin": "^0.8.0",
+        "vite": "^4.0.0"
+    }
+}
